@@ -18,7 +18,7 @@ Tags are essential for organizing and categorizing learning resources, making it
 
 ## Price
  - Free
- - Fremium
+ - Fremium - a resource offering free content and paid options for advanced or premium materials.
  - Paid
 
 ## Certificate
