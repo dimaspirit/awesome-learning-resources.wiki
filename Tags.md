@@ -25,9 +25,6 @@ Tags are essential for organizing and categorizing learning resources, making it
  - Certificate Provided
  - No Certificate
 
-## Provider
- - freeCodeCamp
-
 ## Topics
  - Software Development
  - Web Development
