@@ -4,7 +4,7 @@ Tags are essential for organizing and categorizing learning resources, making it
 **Each resource has to contain a tags.**
 
 ## Types
-Specifies the structural format of a learning resource, indicating how content is organized and delivered for learning.
+Defines the structure and delivery format of a learning resource.
 
 **Course** - A standalone learning program focused on a specific topic.
 
