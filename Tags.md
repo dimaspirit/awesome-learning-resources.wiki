@@ -1,14 +1,17 @@
 # Tags
 Tags are essential for organizing and categorizing learning resources, making it easier for users to find exactly what they need based on their preferences, goals, and skill levels. They simplify navigation, save time, and enhance the user experience by providing clear and relevant filtering options.
 
-**Each resource has to contain a minimum of one tag from each category.**
+**Each resource has to contain a tags.**
 
-## Type
- - course
- - path
+## Types
+Specifies the structural format of a learning resource, indicating how content is organized and delivered for learning.
 
-## Language
- - English
+**Course** - A standalone learning program focused on a specific topic.
+
+**Path** - A guided sequence of courses for deeper learning.
+
+## Languages
+The languages the resource is available in.
 
 ## Level
  - Beginner
